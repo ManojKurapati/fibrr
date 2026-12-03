@@ -31,6 +31,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/midas.css">
+<link rel="stylesheet" href="assets/menu.css">
 <style>
 /* ===================================================================
    Midas homepage: dark and gold, scroll-driven.
@@ -527,11 +528,7 @@ footer{border-top:1px solid rgba(232,182,56,.12);padding:40px 0;color:var(--mute
   <symbol id="ic-log" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M8 13h8M8 17h5"/></symbol>
 </svg>
 
-<nav class="top" id="nav" aria-label="Main"><div class="wrap nav">
-  <a href="#top"><img src="cfo-preview/img/logo.svg" alt="{{attr nav.logoAlt}}" width="120" height="30"></a>
-  <div class="links">{{#each nav.links}}<a href="{{attr href}}">{{label}}</a>{{/each}}</div>
-  <a class="btn btn-cta mag" href="#demo" data-track="cta_book_demo" data-loc="nav"><span>{{nav.cta}}</span></a>
-</div></nav>
+<!--NAV-->
 
 <main id="main">
 <header class="hero" id="top"><canvas id="heroFx" aria-hidden="true"></canvas><div class="wrap">
@@ -694,6 +691,7 @@ footer{border-top:1px solid rgba(232,182,56,.12);padding:40px 0;color:var(--mute
 </div></footer>
 
 <script src="assets/midas.js"></script>
+<script src="assets/menu.js"></script>
 <script src="assets/hero-3d.js"></script>
 <script>
 (function(){

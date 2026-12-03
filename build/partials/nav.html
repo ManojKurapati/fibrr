@@ -1,0 +1,15 @@
+<nav class="top" id="nav" aria-label="Main"><div class="wrap nav">
+  <a href="{{base}}#top"><img src="{{base}}cfo-preview/img/logo.svg" alt="{{attr nav.logoAlt}}" width="120" height="30"></a>
+  <div class="links">{{#each nav.links}}<a href="{{base}}{{attr href}}">{{label}}</a>{{/each}}</div>
+  <div class="sol" id="sol">
+    <button class="sol-btn" type="button" aria-expanded="false" aria-controls="solMenu">{{sol.menu.label}}<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+    <div class="sol-menu" id="solMenu">
+      <div class="sol-in">
+        <div class="sol-col"><p class="sol-h">{{sol.menu.byRole}}</p><ul>{{#each sol.roles}}<li><a href="{{base}}solutions/{{attr slug}}/"{{#if current}} aria-current="page"{{/if}}>{{name}}</a></li>{{/each}}</ul></div>
+        <div class="sol-col sol-ind"><p class="sol-h">{{sol.menu.byIndustry}}</p><ul>{{#each sol.industries}}<li><a href="{{base}}solutions/{{attr slug}}/"{{#if current}} aria-current="page"{{/if}}>{{name}}</a></li>{{/each}}</ul></div>
+      </div>
+      <a class="sol-all" href="{{base}}solutions/">{{sol.menu.all}} →</a>
+    </div>
+  </div>
+  <a class="btn btn-cta mag" href="{{base}}#demo" data-track="cta_book_demo" data-loc="nav"><span>{{nav.cta}}</span></a>
+</div></nav>

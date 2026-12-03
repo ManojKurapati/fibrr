@@ -31,6 +31,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/midas.css">
+<link rel="stylesheet" href="assets/menu.css">
 <style>
 /* ===================================================================
    Midas homepage: dark and gold, scroll-driven.
@@ -530,8 +531,19 @@ footer{border-top:1px solid rgba(232,182,56,.12);padding:40px 0;color:var(--mute
 <nav class="top" id="nav" aria-label="Main"><div class="wrap nav">
   <a href="#top"><img src="cfo-preview/img/logo.svg" alt="Midas" width="120" height="30"></a>
   <div class="links"><a href="#problem">The problem</a><a href="#fibr">Fibr</a><a href="#how">How it works</a><a href="#security">Security</a></div>
+  <div class="sol" id="sol">
+    <button class="sol-btn" type="button" aria-expanded="false" aria-controls="solMenu">Solutions<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+    <div class="sol-menu" id="solMenu">
+      <div class="sol-in">
+        <div class="sol-col"><p class="sol-h">By role</p><ul><li><a href="solutions/cfo/">CFO</a></li><li><a href="solutions/controller/">Controller</a></li><li><a href="solutions/accounting-firms/">Accounting firms</a></li><li><a href="solutions/private-equity/">Private equity</a></li><li><a href="solutions/finance-transformation/">Finance transformation</a></li></ul></div>
+        <div class="sol-col sol-ind"><p class="sol-h">By industry</p><ul><li><a href="solutions/tech-software/">Tech &amp; Software</a></li><li><a href="solutions/financial-services/">Financial Services</a></li><li><a href="solutions/healthcare/">Healthcare</a></li><li><a href="solutions/logistics/">Logistics</a></li><li><a href="solutions/professional-services/">Professional Services</a></li><li><a href="solutions/media-entertainment/">Media &amp; Entertainment</a></li><li><a href="solutions/hospitality/">Hospitality</a></li><li><a href="solutions/real-estate/">Real Estate</a></li><li><a href="solutions/manufacturing-hardware/">Manufacturing &amp; Hardware</a></li><li><a href="solutions/crypto/">Crypto</a></li><li><a href="solutions/nonprofit/">Nonprofit</a></li><li><a href="solutions/ecommerce/">Ecommerce &amp; Marketplaces</a></li></ul></div>
+      </div>
+      <a class="sol-all" href="solutions/">See all solutions →</a>
+    </div>
+  </div>
   <a class="btn btn-cta mag" href="#demo" data-track="cta_book_demo" data-loc="nav"><span>Book a demo</span></a>
 </div></nav>
+
 
 <main id="main">
 <header class="hero" id="top"><canvas id="heroFx" aria-hidden="true"></canvas><div class="wrap">
@@ -772,6 +784,7 @@ footer{border-top:1px solid rgba(232,182,56,.12);padding:40px 0;color:var(--mute
 </div></footer>
 
 <script src="assets/midas.js"></script>
+<script src="assets/menu.js"></script>
 <script src="assets/hero-3d.js"></script>
 <script>
 (function(){
