@@ -32,6 +32,7 @@
 <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/midas.css">
 <link rel="stylesheet" href="assets/menu.css">
+<link rel="stylesheet" href="assets/team.css">
 <style>
 /* ===================================================================
    Midas homepage: dark and gold, scroll-driven.
@@ -651,6 +652,14 @@ footer{border-top:1px solid rgba(232,182,56,.12);padding:40px 0;color:var(--mute
   </div>{{/each}}</div>
 </div></section>
 
+<section class="center" id="teammates" aria-labelledby="tmH"><div class="wrap">
+  <span class="kicker scr">{{team.home.kicker}}</span>
+  <h2 class="serif h2 split-h" id="tmH">{{team.home.title}}</h2>
+  <div class="idea rv">{{#each team.lines}}<p>{{this}}</p>{{/each}}</div>
+  <ul class="tm-row">{{#each team.mates}}<li class="rv" style="transition-delay:calc({{@index}} * 90ms)"><a href="teammates/#{{attr id}}"><div class="gyro" aria-hidden="true" style="--sp:calc(.8 + {{@index}} * .12)"><i></i><i></i><i></i><b>{{initial}}</b></div><b class="nm">{{name}}</b><span>{{line}}</span></a></li>{{/each}}</ul>
+  <a class="textlink" href="teammates/">{{team.home.link}} →</a>
+</div></section>
+
 <section class="truth" id="truth" aria-labelledby="truthH"><div class="wrap">
   <blockquote class="tq"><span class="qm" aria-hidden="true">“</span><h2 class="serif" id="truthH"><span>{{truth.line1}}</span> <span class="gold">{{truth.line2}}</span></h2></blockquote>
   <div class="venn io" role="img" aria-label="{{attr truth.left}}: {{attr truth.leftSub}}. {{attr truth.right}}: {{attr truth.rightSub}}. {{attr truth.center}} gives you both."><div class="venn-in" aria-hidden="true">
@@ -820,7 +829,7 @@ function onScroll(){ticking=false;
  if(MOTION){const h=root.scrollHeight-innerHeight;bar.style.setProperty('--sp',h>0?(scrollY/h).toFixed(4):0);
   hero.style.setProperty('--hp',clamp(scrollY/(innerHeight*.9),0,1).toFixed(3))}
  storyTick();fixTick();truthTick();
- let cur=null;navLinks.forEach(a=>{const s=document.querySelector(a.getAttribute('href'));if(s&&s.getBoundingClientRect().top<innerHeight*.4)cur=a});navLinks.forEach(a=>a.classList.toggle('cur',a===cur));
+ let cur=null;navLinks.forEach(a=>{const h=a.getAttribute('href');const s=h[0]==='#'&&document.querySelector(h);if(s&&s.getBoundingClientRect().top<innerHeight*.4)cur=a});navLinks.forEach(a=>a.classList.toggle('cur',a===cur));
 }
 addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(onScroll)}},{passive:true});
 addEventListener('resize',()=>{setPin();onScroll()});

@@ -20,6 +20,10 @@
         "href": "#fibr"
       },
       {
+        "label": "Teammates",
+        "href": "teammates/"
+      },
+      {
         "label": "How it works",
         "href": "#how"
       },

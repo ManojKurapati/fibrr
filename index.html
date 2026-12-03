@@ -32,6 +32,7 @@
 <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/midas.css">
 <link rel="stylesheet" href="assets/menu.css">
+<link rel="stylesheet" href="assets/team.css">
 <style>
 /* ===================================================================
    Midas homepage: dark and gold, scroll-driven.
@@ -530,7 +531,7 @@ footer{border-top:1px solid rgba(232,182,56,.12);padding:40px 0;color:var(--mute
 
 <nav class="top" id="nav" aria-label="Main"><div class="wrap nav">
   <a href="#top"><img src="cfo-preview/img/logo.svg" alt="Midas" width="120" height="30"></a>
-  <div class="links"><a href="#problem">The problem</a><a href="#fibr">Fibr</a><a href="#how">How it works</a><a href="#security">Security</a></div>
+  <div class="links"><a href="#problem">The problem</a><a href="#fibr">Fibr</a><a href="teammates/">Teammates</a><a href="#how">How it works</a><a href="#security">Security</a></div>
   <div class="sol" id="sol">
     <button class="sol-btn" type="button" aria-expanded="false" aria-controls="solMenu">Solutions<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
     <div class="sol-menu" id="solMenu">
@@ -735,6 +736,14 @@ footer{border-top:1px solid rgba(232,182,56,.12);padding:40px 0;color:var(--mute
   </div></div>
 </div></section>
 
+<section class="center" id="teammates" aria-labelledby="tmH"><div class="wrap">
+  <span class="kicker scr">Teammates</span>
+  <h2 class="serif h2 split-h" id="tmH">Meet your <span class="gold">Teammates.</span></h2>
+  <div class="idea rv"><p>Midas builds financial infrastructure and does the financial engineering on top of it.</p><p>Teammates are the AI agents who do that engineering, working beside your finance team.</p></div>
+  <ul class="tm-row"><li class="rv" style="transition-delay:calc(0 * 90ms)"><a href="teammates/#reconciler"><div class="gyro" aria-hidden="true" style="--sp:calc(.8 + 0 * .12)"><i></i><i></i><i></i><b>I</b></div><b class="nm">The Reconciler</b><span>Turns everything that already happened into one clean ledger.</span></a></li><li class="rv" style="transition-delay:calc(1 * 90ms)"><a href="teammates/#recorder"><div class="gyro" aria-hidden="true" style="--sp:calc(.8 + 1 * .12)"><i></i><i></i><i></i><b>II</b></div><b class="nm">The Recorder</b><span>Captures every transaction the moment it happens.</span></a></li><li class="rv" style="transition-delay:calc(2 * 90ms)"><a href="teammates/#forecaster"><div class="gyro" aria-hidden="true" style="--sp:calc(.8 + 2 * .12)"><i></i><i></i><i></i><b>III</b></div><b class="nm">The Forecaster</b><span>Models cash and P&amp;L on numbers you can trust.</span></a></li><li class="rv" style="transition-delay:calc(3 * 90ms)"><a href="teammates/#analyst"><div class="gyro" aria-hidden="true" style="--sp:calc(.8 + 3 * .12)"><i></i><i></i><i></i><b>IV</b></div><b class="nm">The Analyst</b><span>Answers in plain English, traced to source.</span></a></li><li class="rv" style="transition-delay:calc(4 * 90ms)"><a href="teammates/#auditor"><div class="gyro" aria-hidden="true" style="--sp:calc(.8 + 4 * .12)"><i></i><i></i><i></i><b>V</b></div><b class="nm">The Auditor</b><span>Keeps the record straight, so you never have to reconstruct it.</span></a></li></ul>
+  <a class="textlink" href="teammates/">Meet the Teammates →</a>
+</div></section>
+
 <section class="truth" id="truth" aria-labelledby="truthH"><div class="wrap">
   <blockquote class="tq"><span class="qm" aria-hidden="true">“</span><h2 class="serif" id="truthH"><span>Truth is power.</span> <span class="gold">Have both.</span></h2></blockquote>
   <div class="venn io" role="img" aria-label="Truth: Clean, live books. Power: A forecast you can act on. Fibr gives you both."><div class="venn-in" aria-hidden="true">
@@ -913,7 +922,7 @@ function onScroll(){ticking=false;
  if(MOTION){const h=root.scrollHeight-innerHeight;bar.style.setProperty('--sp',h>0?(scrollY/h).toFixed(4):0);
   hero.style.setProperty('--hp',clamp(scrollY/(innerHeight*.9),0,1).toFixed(3))}
  storyTick();fixTick();truthTick();
- let cur=null;navLinks.forEach(a=>{const s=document.querySelector(a.getAttribute('href'));if(s&&s.getBoundingClientRect().top<innerHeight*.4)cur=a});navLinks.forEach(a=>a.classList.toggle('cur',a===cur));
+ let cur=null;navLinks.forEach(a=>{const h=a.getAttribute('href');const s=h[0]==='#'&&document.querySelector(h);if(s&&s.getBoundingClientRect().top<innerHeight*.4)cur=a});navLinks.forEach(a=>a.classList.toggle('cur',a===cur));
 }
 addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(onScroll)}},{passive:true});
 addEventListener('resize',()=>{setPin();onScroll()});
