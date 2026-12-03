@@ -1,0 +1,371 @@
+{
+  "_readme": "All homepage copy lives in this file. Edit the text, then rebuild (Netlify rebuilds on every push; on Windows run build/build.ps1). Wrap words in *asterisks* to make them gold italic. Keys starting with _ are notes and never appear on the page.",
+  "seo": {
+    "title": "Midas: Reinvent finance",
+    "description": "Fibr, the financial brain, cleans your past, captures your present and forecasts your future.",
+    "ogTitle": "Midas: Reinvent finance",
+    "ogDescription": "Fibr, the financial brain, cleans your past, captures your present and forecasts your future.",
+    "ogImageAlt": "Reinvent finance. Truth is power. Have both. Midas.",
+    "orgDescription": "Midas is finance infrastructure for the business revolution. Fibr, the financial brain, cleans your past, captures your present and forecasts your future."
+  },
+  "nav": {
+    "logoAlt": "Midas",
+    "links": [
+      {
+        "label": "The problem",
+        "href": "#problem"
+      },
+      {
+        "label": "Fibr",
+        "href": "#fibr"
+      },
+      {
+        "label": "How it works",
+        "href": "#how"
+      },
+      {
+        "label": "Security",
+        "href": "#security"
+      }
+    ],
+    "cta": "Book a demo"
+  },
+  "hero": {
+    "lead": "Your finance data is",
+    "words": [
+      {
+        "word": "messy",
+        "label": "Past",
+        "id": "past"
+      },
+      {
+        "word": "missing",
+        "label": "Present",
+        "id": "present"
+      },
+      {
+        "word": "a guess",
+        "label": "Future",
+        "id": "future"
+      }
+    ],
+    "resolve": "Reinvent finance.",
+    "sub": "Midas is finance infrastructure. Fibr is the financial brain that cleans your past, captures your present and forecasts your future.",
+    "cta": "Book a demo",
+    "replay": "Replay",
+    "scroll": "Scroll",
+    "_note": "No product figures on the homepage. The hero is the headline, one line and the button."
+  },
+  "connects": {
+    "_note": "Systems Fibr connects to. Text only, no third-party logos.",
+    "title": "Works with the systems you already use",
+    "items": [
+      "NetSuite",
+      "QuickBooks",
+      "Xero",
+      "Zoho Books",
+      "Tally",
+      "Excel",
+      "Bank feeds",
+      "Stripe",
+      "Shopify",
+      "Email",
+      "WhatsApp"
+    ]
+  },
+  "logos": {
+    "_todo": "TODO: add real customer logos here, e.g. { \"name\": \"Company\", \"src\": \"/assets/logos/company.svg\" }. The row stays hidden while this list is empty. Never add a logo without the customer's written permission.",
+    "title": "Finance teams running on Midas",
+    "items": []
+  },
+  "problem": {
+    "eyebrow": "The problem",
+    "title": "Finance is broken in *three tenses.*",
+    "intro": "Past, present and future. All three are broken.",
+    "tenses": [
+      {
+        "id": "past",
+        "tense": "Past",
+        "word": "messy",
+        "title": "Your data is *a mess.*",
+        "body": "Ten versions of the truth, rebuilt by hand every month.",
+        "visual": {
+          "before": "Scattered across 9 places",
+          "after": "One clean ledger",
+          "files": [
+            {
+              "kind": "XLS",
+              "name": "Group_PL_v7_FINAL.xlsx",
+              "err": "#REF!"
+            },
+            {
+              "kind": "PDF",
+              "name": "Bank statement.pdf",
+              "err": "Month missing"
+            },
+            {
+              "kind": "BANK",
+              "name": "Bank portal export"
+            },
+            {
+              "kind": "MAIL",
+              "name": "Remittance advice",
+              "err": "Unmatched"
+            },
+            {
+              "kind": "CHAT",
+              "name": "Supplier invoice on WhatsApp",
+              "err": "Not booked"
+            },
+            {
+              "kind": "CSV",
+              "name": "ERP_export_Oct.csv"
+            },
+            {
+              "kind": "XLS",
+              "name": "Intercompany_check.xlsx",
+              "err": "Doesn't tie"
+            },
+            {
+              "kind": "PDF",
+              "name": "Card statement.pdf"
+            },
+            {
+              "kind": "MAIL",
+              "name": "Re: Re: Fwd: accruals",
+              "err": "Which version?"
+            }
+          ]
+        }
+      },
+      {
+        "id": "present",
+        "tense": "Present",
+        "word": "missing",
+        "title": "Your data isn't *being captured.*",
+        "body": "Things happen every minute. Your books catch up once a month.",
+        "visual": {
+          "happening": "Happening",
+          "inBooks": "In your books",
+          "waiting": "Waiting for month-end",
+          "caughtUp": "Month-end: catching up",
+          "start": "Day 1",
+          "end": "Day 30"
+        }
+      },
+      {
+        "id": "future",
+        "tense": "Future",
+        "word": "a guess",
+        "title": "Your forecasts *don't hold up.*",
+        "body": "Built on messy, late data, a forecast is just a guess.",
+        "visual": {
+          "actual": "Actual",
+          "forecast": "Forecast",
+          "surprise": "Cash surprise",
+          "gap": "The gap",
+          "today": "Today"
+        }
+      }
+    ]
+  },
+  "fixes": {
+    "eyebrow": "The fix",
+    "title": "Fibr fixes *all three.*",
+    "stages": [
+      {
+        "tense": "Past",
+        "problem": "Your data is a mess.",
+        "fix": "Fibr cleans and reconciles everything that already happened."
+      },
+      {
+        "tense": "Present",
+        "problem": "Your data isn't being captured.",
+        "fix": "Fibr captures every transaction as it happens. Your books are always live."
+      },
+      {
+        "tense": "Future",
+        "problem": "Your forecasts don't hold up.",
+        "fix": "Fibr forecasts cash and P&L on data you can trust."
+      }
+    ],
+    "problemLabel": "The problem",
+    "fixLabel": "With Fibr"
+  },
+  "fibr": {
+    "eyebrow": "Meet Fibr",
+    "title": "Fibr, the *Financial Brain.*",
+    "intro": "It cleans your data, captures it live and forecasts from it.",
+    "tiles": [
+      {
+        "icon": "past",
+        "tag": "Past",
+        "title": "Clean the past",
+        "text": "Bank, ledger and intercompany, reconciled.",
+        "rows": [
+          {
+            "a": "Bank transfer",
+            "b": "Customer invoice",
+            "ok": true
+          },
+          {
+            "a": "Card payment",
+            "b": "Expense claim",
+            "ok": true
+          },
+          {
+            "a": "Supplier payment",
+            "b": "Purchase order",
+            "ok": true
+          },
+          {
+            "a": "Incoming wire",
+            "b": "No match yet",
+            "flag": true
+          }
+        ]
+      },
+      {
+        "icon": "present",
+        "tag": "Present",
+        "title": "Capture the present",
+        "text": "Every transaction, the moment it happens.",
+        "feed": [
+          {
+            "t": "Card payment",
+            "s": "Stripe",
+            "when": "now"
+          },
+          {
+            "t": "Supplier invoice",
+            "s": "WhatsApp",
+            "when": "2m"
+          },
+          {
+            "t": "Customer payment",
+            "s": "Bank",
+            "when": "6m"
+          },
+          {
+            "t": "Online order",
+            "s": "Shopify",
+            "when": "9m"
+          }
+        ]
+      },
+      {
+        "icon": "future",
+        "tag": "Future",
+        "title": "Forecast the future",
+        "text": "Cash and P&L on numbers you can trust.",
+        "spark": "Cash forecast"
+      },
+      {
+        "icon": "ask",
+        "tag": "Anytime",
+        "title": "Ask anything",
+        "text": "Plain English. Answers traced to source.",
+        "example": "Why did margin drop last month?",
+        "answer": "Freight costs rose. Two entities changed carriers.",
+        "typing": "Fibr is reading the books"
+      }
+    ]
+  },
+  "how": {
+    "eyebrow": "How Fibr works",
+    "title": "Your data in. *The truth out.*",
+    "layers": [
+      {
+        "kind": "in",
+        "label": "Your data",
+        "chips": [
+          "ERP",
+          "Excel",
+          "Banks",
+          "Invoices",
+          "Email"
+        ]
+      },
+      {
+        "kind": "brain",
+        "label": "Fibr, the financial brain",
+        "chips": [
+          "Every number traced to source",
+          "Human approves every posting",
+          "Full audit trail"
+        ]
+      },
+      {
+        "kind": "out",
+        "label": "What you get",
+        "chips": [
+          "Clean books",
+          "A live view of profit and cash",
+          "A forecast you can trust"
+        ]
+      }
+    ],
+    "flow": "Fibr, the financial brain"
+  },
+  "truth": {
+    "line1": "Truth is power.",
+    "line2": "Have both.",
+    "left": "Truth",
+    "leftSub": "Clean, live books",
+    "right": "Power",
+    "rightSub": "A forecast you can act on",
+    "center": "Fibr"
+  },
+  "security": {
+    "eyebrow": "Security",
+    "title": "Built to be trusted with *your books.*",
+    "items": [
+      {
+        "icon": "read",
+        "title": "Read-only"
+      },
+      {
+        "icon": "money",
+        "title": "Can't move money"
+      },
+      {
+        "icon": "lock",
+        "title": "Encrypted"
+      },
+      {
+        "icon": "log",
+        "title": "Every action logged"
+      }
+    ],
+    "link": "Read the security overview"
+  },
+  "cta": {
+    "title": "*Reinvent finance.* Book a demo.",
+    "name": "Your name",
+    "email": "Work email",
+    "company": "Company",
+    "button": "Book a demo",
+    "sending": "Sending...",
+    "thanks": "Thanks. We'll be in touch within one business day.",
+    "error": "Something went wrong. Please try again in a minute.",
+    "sub": "See your own books cleaned, captured and forecast."
+  },
+  "footer": {
+    "tagline": "Finance infrastructure for the business revolution.",
+    "links": [
+      {
+        "label": "Security",
+        "href": "security/"
+      },
+      {
+        "label": "Privacy",
+        "href": "tech/privacy/"
+      },
+      {
+        "label": "Terms",
+        "href": "tech/terms/"
+      }
+    ],
+    "copyright": "© 2026 Midas"
+  }
+}
