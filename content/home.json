@@ -2,11 +2,11 @@
   "_readme": "All homepage copy lives in this file. Edit the text, then rebuild (Netlify rebuilds on every push; on Windows run build/build.ps1). Wrap words in *asterisks* to make them gold italic. Keys starting with _ are notes and never appear on the page.",
   "seo": {
     "title": "Midas: Reinventing finance",
-    "description": "Fibr, the financial brain, cleans your past, captures your present and forecasts your future.",
+    "description": "Fibr, the financial brain, turns scattered financial data into one clean, live view and a forecast you can trust.",
     "ogTitle": "Midas: Reinventing finance",
-    "ogDescription": "Fibr, the financial brain, cleans your past, captures your present and forecasts your future.",
+    "ogDescription": "Fibr, the financial brain, turns scattered financial data into one clean, live view and a forecast you can trust.",
     "ogImageAlt": "Reinvent finance. Truth is power. Have both. Midas.",
-    "orgDescription": "Midas is finance infrastructure for the business revolution. Fibr, the financial brain, cleans your past, captures your present and forecasts your future."
+    "orgDescription": "Midas is financial infrastructure for the business revolution. Fibr, the financial brain, turns scattered financial data into one clean, live view and a forecast you can trust."
   },
   "nav": {
     "logoAlt": "Midas",
@@ -43,22 +43,25 @@
     "words": [
       {
         "word": "messy",
-        "label": "Past",
-        "id": "past"
+        "label": "",
+        "id": "past",
+        "tag": "The mess"
       },
       {
         "word": "missing",
-        "label": "Present",
-        "id": "present"
+        "label": "",
+        "id": "present",
+        "tag": "The lag"
       },
       {
         "word": "a guess",
-        "label": "Future",
-        "id": "future"
+        "label": "",
+        "id": "future",
+        "tag": "The guess"
       }
     ],
     "resolve": "Reinventing finance.",
-    "sub": "Midas is finance infrastructure. Fibr is the financial brain that cleans your past, captures your present and forecasts your future.",
+    "sub": "Midas is financial infrastructure. Fibr is the financial brain that turns scattered financial data into one clean, live view and a forecast you can trust.",
     "cta": "Book a demo",
     "replay": "Replay",
     "scroll": "Scroll",
@@ -89,12 +92,12 @@
   },
   "problem": {
     "eyebrow": "The problem",
-    "title": "Finance is broken in *three tenses.*",
-    "intro": "Past, present and future. All three are broken.",
+    "title": "Finance has *three blind spots.*",
+    "intro": "The mess, the lag and the guess. Every finance team lives with all three.",
     "tenses": [
       {
         "id": "past",
-        "tense": "Past",
+        "tense": "The mess",
         "word": "messy",
         "title": "Your data is *a mess.*",
         "body": "Ten versions of the truth, rebuilt by hand every month.",
@@ -149,7 +152,7 @@
       },
       {
         "id": "present",
-        "tense": "Present",
+        "tense": "The lag",
         "word": "missing",
         "title": "Your data isn't *being captured.*",
         "body": "Things happen every minute. Your books catch up once a month.",
@@ -164,7 +167,7 @@
       },
       {
         "id": "future",
-        "tense": "Future",
+        "tense": "The guess",
         "word": "a guess",
         "title": "Your forecasts *don't hold up.*",
         "body": "Built on messy, late data, a forecast is just a guess.",
@@ -180,26 +183,27 @@
   },
   "fixes": {
     "eyebrow": "The fix",
-    "title": "Fibr fixes *all three.*",
+    "title": "The Midas *touch.*",
     "stages": [
       {
-        "tense": "Past",
+        "tense": "Clean",
         "problem": "Your data is a mess.",
         "fix": "Fibr cleans and reconciles everything that already happened."
       },
       {
-        "tense": "Present",
+        "tense": "Live",
         "problem": "Your data isn't being captured.",
         "fix": "Fibr captures every transaction as it happens. Your books are always live."
       },
       {
-        "tense": "Future",
+        "tense": "Foreseen",
         "problem": "Your forecasts don't hold up.",
         "fix": "Fibr forecasts cash and P&L on data you can trust."
       }
     ],
     "problemLabel": "The problem",
-    "fixLabel": "With Fibr"
+    "fixLabel": "With Fibr",
+    "intro": "Everything Fibr touches turns to gold."
   },
   "fibr": {
     "eyebrow": "Meet Fibr",
@@ -208,8 +212,8 @@
     "tiles": [
       {
         "icon": "past",
-        "tag": "Past",
-        "title": "Clean the past",
+        "tag": "Clean",
+        "title": "Clean every record",
         "text": "Bank, ledger and intercompany, reconciled.",
         "rows": [
           {
@@ -236,8 +240,8 @@
       },
       {
         "icon": "present",
-        "tag": "Present",
-        "title": "Capture the present",
+        "tag": "Live",
+        "title": "Capture every transaction",
         "text": "Every transaction, the moment it happens.",
         "feed": [
           {
@@ -264,14 +268,14 @@
       },
       {
         "icon": "future",
-        "tag": "Future",
-        "title": "Forecast the future",
+        "tag": "Foreseen",
+        "title": "See what is coming",
         "text": "Cash and P&L on numbers you can trust.",
         "spark": "Cash forecast"
       },
       {
         "icon": "ask",
-        "tag": "Anytime",
+        "tag": "Ask",
         "title": "Ask anything",
         "text": "Plain English. Answers traced to source.",
         "example": "Why did margin drop last month?",
