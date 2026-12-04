@@ -2,11 +2,11 @@
   "_readme": "All homepage copy lives in this file. Edit the text, then rebuild (Netlify rebuilds on every push; on Windows run build/build.ps1). Wrap words in *asterisks* to make them gold italic. Keys starting with _ are notes and never appear on the page.",
   "seo": {
     "title": "Midas: Reinventing finance",
-    "description": "Midas is building financial infrastructure for the agentic world. FiBr, your financial brain, gathers, evolves and forecasts your data.",
+    "description": "Midas is the financial infrastructure for the agentic world. FiBr, your financial brain, gathers, evolves and forecasts your data.",
     "ogTitle": "Midas: Reinventing finance",
-    "ogDescription": "Midas is building financial infrastructure for the agentic world. FiBr, your financial brain, gathers, evolves and forecasts your data.",
+    "ogDescription": "Midas is the financial infrastructure for the agentic world. FiBr, your financial brain, gathers, evolves and forecasts your data.",
     "ogImageAlt": "Reinvent finance. Truth is power. Have both. Midas.",
-    "orgDescription": "Midas is building financial infrastructure for the agentic world, making enterprise resources finance native. FiBr, your financial brain, gathers, evolves and forecasts your data."
+    "orgDescription": "Midas is the financial infrastructure for the agentic world, making enterprise resources finance native. FiBr, your financial brain, gathers, evolves and forecasts your data."
   },
   "nav": {
     "logoAlt": "Midas",
@@ -61,7 +61,7 @@
       }
     ],
     "resolve": "Reinventing finance.",
-    "sub": "Midas is building financial infrastructure for the agentic world, making enterprise resources finance native. FiBr, your financial brain, gathers, evolves and forecasts your data.",
+    "sub": "Midas is the financial infrastructure for the agentic world, making enterprise resources finance native. FiBr, your financial brain, gathers, evolves and forecasts your data.",
     "cta": "Book a demo",
     "replay": "Replay",
     "scroll": "Scroll",
