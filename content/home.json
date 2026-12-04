@@ -2,11 +2,11 @@
   "_readme": "All homepage copy lives in this file. Edit the text, then rebuild (Netlify rebuilds on every push; on Windows run build/build.ps1). Wrap words in *asterisks* to make them gold italic. Keys starting with _ are notes and never appear on the page.",
   "seo": {
     "title": "Midas: Reinventing finance",
-    "description": "FiBr, the financial brain, turns scattered financial data into one clean, live view and a forecast you can trust.",
+    "description": "Midas is building financial infrastructure for the agentic world. FiBr, the financial brain, gathers, evolves and forecasts your data.",
     "ogTitle": "Midas: Reinventing finance",
-    "ogDescription": "FiBr, the financial brain, turns scattered financial data into one clean, live view and a forecast you can trust.",
+    "ogDescription": "Midas is building financial infrastructure for the agentic world. FiBr, the financial brain, gathers, evolves and forecasts your data.",
     "ogImageAlt": "Reinvent finance. Truth is power. Have both. Midas.",
-    "orgDescription": "Midas is financial infrastructure for the business revolution. FiBr, the financial brain, turns scattered financial data into one clean, live view and a forecast you can trust."
+    "orgDescription": "Midas is building financial infrastructure for the agentic world, making enterprise resources finance native. FiBr, the financial brain, gathers, evolves and forecasts your data."
   },
   "nav": {
     "logoAlt": "Midas",
@@ -61,7 +61,7 @@
       }
     ],
     "resolve": "Reinventing finance.",
-    "sub": "Midas is financial infrastructure. FiBr is the financial brain that turns scattered financial data into one clean, live view and a forecast you can trust.",
+    "sub": "Midas is building financial infrastructure for the agentic world, making enterprise resources finance native. FiBr, the financial brain, gathers, evolves and forecasts your data.",
     "cta": "Book a demo",
     "replay": "Replay",
     "scroll": "Scroll",
@@ -364,7 +364,7 @@
     "sub": "See your own books cleaned, captured and forecast."
   },
   "footer": {
-    "tagline": "Finance infrastructure for the business revolution.",
+    "tagline": "Financial infrastructure for the agentic world.",
     "links": [
       {
         "label": "Integrations",
