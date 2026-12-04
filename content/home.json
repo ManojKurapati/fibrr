@@ -1,9 +1,9 @@
 {
   "_readme": "All homepage copy lives in this file. Edit the text, then rebuild (Netlify rebuilds on every push; on Windows run build/build.ps1). Wrap words in *asterisks* to make them gold italic. Keys starting with _ are notes and never appear on the page.",
   "seo": {
-    "title": "Midas: Reinvent finance",
+    "title": "Midas: Reinventing finance",
     "description": "Fibr, the financial brain, cleans your past, captures your present and forecasts your future.",
-    "ogTitle": "Midas: Reinvent finance",
+    "ogTitle": "Midas: Reinventing finance",
     "ogDescription": "Fibr, the financial brain, cleans your past, captures your present and forecasts your future.",
     "ogImageAlt": "Reinvent finance. Truth is power. Have both. Midas.",
     "orgDescription": "Midas is finance infrastructure for the business revolution. Fibr, the financial brain, cleans your past, captures your present and forecasts your future."
@@ -35,7 +35,7 @@
     "cta": "Book a demo"
   },
   "hero": {
-    "lead": "Your finance data is",
+    "lead": "Your financial data is",
     "words": [
       {
         "word": "messy",
@@ -53,7 +53,7 @@
         "id": "future"
       }
     ],
-    "resolve": "Reinvent finance.",
+    "resolve": "Reinventing finance.",
     "sub": "Midas is finance infrastructure. Fibr is the financial brain that cleans your past, captures your present and forecasts your future.",
     "cta": "Book a demo",
     "replay": "Replay",
@@ -344,7 +344,7 @@
     "link": "Read the security overview"
   },
   "cta": {
-    "title": "*Reinvent finance.* Book a demo.",
+    "title": "*Reinventing finance.* Book a demo.",
     "name": "Your name",
     "email": "Work email",
     "company": "Company",
