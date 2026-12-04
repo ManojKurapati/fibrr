@@ -2,13 +2,13 @@
   "_readme": "Copy for /integrations/. List only sources Midas actually reads today: the homepage list plus Business Central (live in the app). Names are text only, no third-party logos. Rebuild with `node build/integrations.mjs`.",
 
   "seoTitle": "Integrations: Midas",
-  "seoDescription": "Fibr reads the systems your financial data already lives in: ERPs and accounting software, Excel, your finance inbox, WhatsApp, bank feeds, Stripe and Shopify.",
+  "seoDescription": "FiBr reads the systems your financial data already lives in: ERPs and accounting software, Excel, your finance inbox, WhatsApp, bank feeds, Stripe and Shopify.",
 
   "kicker": "Integrations",
   "title": "Works with *everything you already use.*",
-  "sub": "ERPs, spreadsheets, mailboxes and messages. Fibr reads them all, read-only, and brings every transaction into one view.",
+  "sub": "ERPs, spreadsheets, mailboxes and messages. FiBr reads them all, read-only, and brings every transaction into one view.",
   "cta": "Book a demo",
-  "core": "Fibr",
+  "core": "FiBr",
 
   "allLabel": "All",
   "searchLabel": "Search integrations",
@@ -41,7 +41,7 @@
 
   "stepsTitle": "Connected in *three steps.*",
   "steps": [
-    { "title": "Connect", "text": "Grant read-only access. Fibr never writes to your systems and cannot move money." },
+    { "title": "Connect", "text": "Grant read-only access. FiBr never writes to your systems and cannot move money." },
     { "title": "Capture", "text": "Teammates pick up every transaction, invoice and receipt as it happens." },
     { "title": "Check", "text": "Everything is reconciled and traced to source, and a person signs off before anything posts." }
   ],

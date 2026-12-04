@@ -1,10 +1,10 @@
 {
-  "_readme": "Copy for /case-studies/. No client names, figures or quotes appear until a client has approved them in writing. Outcomes describe what Fibr does, not invented results. Rebuild with `node build/cases.mjs`.",
+  "_readme": "Copy for /case-studies/. No client names, figures or quotes appear until a client has approved them in writing. Outcomes describe what FiBr does, not invented results. Rebuild with `node build/cases.mjs`.",
   "seoTitle": "Case studies: Midas",
-  "seoDescription": "How Midas deployed Fibr for a multi-entity, multi-currency group, an ecommerce brand, an automotive group, a trading enterprise and a shipping and logistics group.",
+  "seoDescription": "How Midas deployed FiBr for a multi-entity, multi-currency group, an ecommerce brand, an automotive group, a trading enterprise and a shipping and logistics group.",
   "kicker": "Case studies",
   "title": "Deployed where finance is *hardest.*",
-  "sub": "Many entities, many currencies, many locations. Here is how Fibr went live for the businesses that have all three.",
+  "sub": "Many entities, many currencies, many locations. Here is how FiBr went live for the businesses that have all three.",
   "note": "Client names and figures are withheld.",
   "read": "Read the case",
   "cta": "Book a demo",

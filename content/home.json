@@ -2,11 +2,11 @@
   "_readme": "All homepage copy lives in this file. Edit the text, then rebuild (Netlify rebuilds on every push; on Windows run build/build.ps1). Wrap words in *asterisks* to make them gold italic. Keys starting with _ are notes and never appear on the page.",
   "seo": {
     "title": "Midas: Reinventing finance",
-    "description": "Fibr, the financial brain, turns scattered financial data into one clean, live view and a forecast you can trust.",
+    "description": "FiBr, the financial brain, turns scattered financial data into one clean, live view and a forecast you can trust.",
     "ogTitle": "Midas: Reinventing finance",
-    "ogDescription": "Fibr, the financial brain, turns scattered financial data into one clean, live view and a forecast you can trust.",
+    "ogDescription": "FiBr, the financial brain, turns scattered financial data into one clean, live view and a forecast you can trust.",
     "ogImageAlt": "Reinvent finance. Truth is power. Have both. Midas.",
-    "orgDescription": "Midas is financial infrastructure for the business revolution. Fibr, the financial brain, turns scattered financial data into one clean, live view and a forecast you can trust."
+    "orgDescription": "Midas is financial infrastructure for the business revolution. FiBr, the financial brain, turns scattered financial data into one clean, live view and a forecast you can trust."
   },
   "nav": {
     "logoAlt": "Midas",
@@ -16,7 +16,7 @@
         "href": "#problem"
       },
       {
-        "label": "Fibr",
+        "label": "FiBr",
         "href": "#fibr"
       },
       {
@@ -61,14 +61,14 @@
       }
     ],
     "resolve": "Reinventing finance.",
-    "sub": "Midas is financial infrastructure. Fibr is the financial brain that turns scattered financial data into one clean, live view and a forecast you can trust.",
+    "sub": "Midas is financial infrastructure. FiBr is the financial brain that turns scattered financial data into one clean, live view and a forecast you can trust.",
     "cta": "Book a demo",
     "replay": "Replay",
     "scroll": "Scroll",
     "_note": "No product figures on the homepage. The hero is the headline, one line and the button."
   },
   "connects": {
-    "_note": "Systems Fibr connects to. Text only, no third-party logos.",
+    "_note": "Systems FiBr connects to. Text only, no third-party logos.",
     "title": "Works with the systems you already use",
     "items": [
       "NetSuite",
@@ -188,26 +188,26 @@
       {
         "tense": "Clean",
         "problem": "Your data is a mess.",
-        "fix": "Fibr cleans and reconciles everything that already happened."
+        "fix": "FiBr cleans and reconciles everything that already happened."
       },
       {
         "tense": "Live",
         "problem": "Your data isn't being captured.",
-        "fix": "Fibr captures every transaction as it happens. Your books are always live."
+        "fix": "FiBr captures every transaction as it happens. Your books are always live."
       },
       {
         "tense": "Foreseen",
         "problem": "Your forecasts don't hold up.",
-        "fix": "Fibr forecasts cash and P&L on data you can trust."
+        "fix": "FiBr forecasts cash and P&L on data you can trust."
       }
     ],
     "problemLabel": "The problem",
-    "fixLabel": "With Fibr",
-    "intro": "Everything Fibr touches turns to gold."
+    "fixLabel": "With FiBr",
+    "intro": "Everything FiBr touches turns to gold."
   },
   "fibr": {
-    "eyebrow": "Meet Fibr",
-    "title": "Fibr, the *Financial Brain.*",
+    "eyebrow": "Meet FiBr",
+    "title": "FiBr, the *Financial Brain.*",
     "intro": "It cleans your data, captures it live and forecasts from it.",
     "tiles": [
       {
@@ -280,12 +280,12 @@
         "text": "Plain English. Answers traced to source.",
         "example": "Why did margin drop last month?",
         "answer": "Freight costs rose. Two entities changed carriers.",
-        "typing": "Fibr is reading the books"
+        "typing": "FiBr is reading the books"
       }
     ]
   },
   "how": {
-    "eyebrow": "How Fibr works",
+    "eyebrow": "How FiBr works",
     "title": "Your data in. *The truth out.*",
     "layers": [
       {
@@ -301,7 +301,7 @@
       },
       {
         "kind": "brain",
-        "label": "Fibr, the financial brain",
+        "label": "FiBr, the financial brain",
         "chips": [
           "Every number traced to source",
           "Human approves every posting",
@@ -318,7 +318,7 @@
         ]
       }
     ],
-    "flow": "Fibr, the financial brain"
+    "flow": "FiBr, the financial brain"
   },
   "truth": {
     "line1": "Truth is power.",
@@ -327,7 +327,7 @@
     "leftSub": "Clean, live books",
     "right": "Power",
     "rightSub": "A forecast you can act on",
-    "center": "Fibr"
+    "center": "FiBr"
   },
   "security": {
     "eyebrow": "Security",

@@ -7,18 +7,18 @@
     "all": "See all solutions"
   },
   "index": {
-    "title": "Fibr for *every finance team.*",
-    "sub": "Whatever your role and whatever your industry, Fibr turns scattered financial data into one clean, live view and a forecast you can trust.",
+    "title": "FiBr for *every finance team.*",
+    "sub": "Whatever your role and whatever your industry, FiBr turns scattered financial data into one clean, live view and a forecast you can trust.",
     "seoTitle": "Solutions: Midas",
-    "seoDescription": "How Fibr, the financial brain, works for CFOs, controllers, accounting firms, private equity and finance transformation, across twelve industries."
+    "seoDescription": "How FiBr, the financial brain, works for CFOs, controllers, accounting firms, private equity and finance transformation, across twelve industries."
   },
   "page": {
     "tensesTitle": "Three blind spots, *cleared.*",
     "problemLabel": "The problem",
-    "fixLabel": "With Fibr",
+    "fixLabel": "With FiBr",
     "getsTitle": "What you *get.*",
-    "moreRoles": "Fibr for other roles",
-    "moreIndustries": "Fibr in other industries",
+    "moreRoles": "FiBr for other roles",
+    "moreIndustries": "FiBr in other industries",
     "ctaTitle": "See it on *your own books.*",
     "ctaSub": "A walkthrough on your data, not a slide deck.",
     "cta": "Book a demo",
@@ -35,7 +35,7 @@
         {
           "tense": "The mess",
           "problem": "Board packs rebuilt by hand from ten spreadsheets.",
-          "fix": "Fibr reconciles every entity into one clean ledger."
+          "fix": "FiBr reconciles every entity into one clean ledger."
         },
         {
           "tense": "The lag",
@@ -64,12 +64,12 @@
         {
           "tense": "The mess",
           "problem": "Bank and ledger matched line by line.",
-          "fix": "Fibr matches them and flags only what needs you."
+          "fix": "FiBr matches them and flags only what needs you."
         },
         {
           "tense": "The lag",
           "problem": "Invoices arrive by email and WhatsApp and sit unbooked.",
-          "fix": "Fibr captures them as they arrive."
+          "fix": "FiBr captures them as they arrive."
         },
         {
           "tense": "The guess",
@@ -93,12 +93,12 @@
         {
           "tense": "The mess",
           "problem": "Every client sends data in a different shape.",
-          "fix": "Fibr cleans and reconciles it the same way every time."
+          "fix": "FiBr cleans and reconciles it the same way every time."
         },
         {
           "tense": "The lag",
           "problem": "Records arrive late and all at once.",
-          "fix": "Fibr captures them as they happen."
+          "fix": "FiBr captures them as they happen."
         },
         {
           "tense": "The guess",
@@ -122,7 +122,7 @@
         {
           "tense": "The mess",
           "problem": "Each company reports in its own format.",
-          "fix": "Fibr cleans each set of books into one consistent view."
+          "fix": "FiBr cleans each set of books into one consistent view."
         },
         {
           "tense": "The lag",
@@ -146,17 +146,17 @@
       "name": "Finance transformation",
       "kicker": "For finance transformation",
       "title": "Modernise finance *without ripping anything out.*",
-      "sub": "Fibr works on the systems you already have and makes their data trustworthy.",
+      "sub": "FiBr works on the systems you already have and makes their data trustworthy.",
       "pains": [
         {
           "tense": "The mess",
           "problem": "Years of data spread across old systems.",
-          "fix": "Fibr cleans and reconciles what already happened."
+          "fix": "FiBr cleans and reconciles what already happened."
         },
         {
           "tense": "The lag",
           "problem": "Manual steps between every system.",
-          "fix": "Fibr captures transactions from each one as they happen."
+          "fix": "FiBr captures transactions from each one as they happen."
         },
         {
           "tense": "The guess",
@@ -182,12 +182,12 @@
         {
           "tense": "The mess",
           "problem": "Stripe payouts never quite match the bank.",
-          "fix": "Fibr matches payouts to the bank and flags the gaps."
+          "fix": "FiBr matches payouts to the bank and flags the gaps."
         },
         {
           "tense": "The lag",
           "problem": "Revenue lives in billing, costs in cards and invoices.",
-          "fix": "Fibr captures both as they happen."
+          "fix": "FiBr captures both as they happen."
         },
         {
           "tense": "The guess",
@@ -211,7 +211,7 @@
         {
           "tense": "The mess",
           "problem": "Bank lines matched by hand, account by account.",
-          "fix": "Fibr reconciles them and surfaces only the exceptions."
+          "fix": "FiBr reconciles them and surfaces only the exceptions."
         },
         {
           "tense": "The lag",
@@ -227,7 +227,7 @@
       "gets": [
         "Every number traced to source",
         "A full audit trail",
-        "Read-only: Fibr can't move money"
+        "Read-only: FiBr can't move money"
       ]
     },
     {
@@ -240,12 +240,12 @@
         {
           "tense": "The mess",
           "problem": "Each site keeps its own books.",
-          "fix": "Fibr reconciles every site into one view."
+          "fix": "FiBr reconciles every site into one view."
         },
         {
           "tense": "The lag",
           "problem": "Supplier invoices pile up unbooked.",
-          "fix": "Fibr captures them as they arrive."
+          "fix": "FiBr captures them as they arrive."
         },
         {
           "tense": "The guess",
@@ -269,12 +269,12 @@
         {
           "tense": "The mess",
           "problem": "Carrier invoices that never match the quotes.",
-          "fix": "Fibr matches invoices and flags the gaps."
+          "fix": "FiBr matches invoices and flags the gaps."
         },
         {
           "tense": "The lag",
           "problem": "Costs land weeks after the trip.",
-          "fix": "Fibr captures costs as they happen."
+          "fix": "FiBr captures costs as they happen."
         },
         {
           "tense": "The guess",
@@ -298,7 +298,7 @@
         {
           "tense": "The mess",
           "problem": "Expenses and invoices scattered across inboxes.",
-          "fix": "Fibr reconciles what already happened."
+          "fix": "FiBr reconciles what already happened."
         },
         {
           "tense": "The lag",
@@ -327,12 +327,12 @@
         {
           "tense": "The mess",
           "problem": "Each project tracked in its own spreadsheet.",
-          "fix": "Fibr reconciles every project into one ledger."
+          "fix": "FiBr reconciles every project into one ledger."
         },
         {
           "tense": "The lag",
           "problem": "Vendor payments surface weeks late.",
-          "fix": "Fibr captures them as they happen."
+          "fix": "FiBr captures them as they happen."
         },
         {
           "tense": "The guess",
@@ -356,12 +356,12 @@
         {
           "tense": "The mess",
           "problem": "Card takings that don't tie to the bank.",
-          "fix": "Fibr matches them and flags the gaps."
+          "fix": "FiBr matches them and flags the gaps."
         },
         {
           "tense": "The lag",
           "problem": "Supplier invoices on WhatsApp, never booked.",
-          "fix": "Fibr captures them as they arrive."
+          "fix": "FiBr captures them as they arrive."
         },
         {
           "tense": "The guess",
@@ -385,12 +385,12 @@
         {
           "tense": "The mess",
           "problem": "Intercompany that never ties out.",
-          "fix": "Fibr reconciles every entity."
+          "fix": "FiBr reconciles every entity."
         },
         {
           "tense": "The lag",
           "problem": "Rent receipts matched by hand.",
-          "fix": "Fibr captures and matches receipts as they land."
+          "fix": "FiBr captures and matches receipts as they land."
         },
         {
           "tense": "The guess",
@@ -414,7 +414,7 @@
         {
           "tense": "The mess",
           "problem": "Purchase orders, receipts and invoices that don't match.",
-          "fix": "Fibr matches them and flags the exceptions."
+          "fix": "FiBr matches them and flags the exceptions."
         },
         {
           "tense": "The lag",
@@ -443,7 +443,7 @@
         {
           "tense": "The mess",
           "problem": "Exchange exports that never tie to the ledger.",
-          "fix": "Fibr reconciles exports, bank and ledger."
+          "fix": "FiBr reconciles exports, bank and ledger."
         },
         {
           "tense": "The lag",
@@ -458,7 +458,7 @@
       ],
       "gets": [
         "A full audit trail",
-        "Read-only: Fibr can't move money",
+        "Read-only: FiBr can't move money",
         "Every number traced to source"
       ]
     },
@@ -472,12 +472,12 @@
         {
           "tense": "The mess",
           "problem": "Grant spend tracked across spreadsheets.",
-          "fix": "Fibr reconciles it into one ledger."
+          "fix": "FiBr reconciles it into one ledger."
         },
         {
           "tense": "The lag",
           "problem": "Donations matched by hand.",
-          "fix": "Fibr captures them as they arrive."
+          "fix": "FiBr captures them as they arrive."
         },
         {
           "tense": "The guess",
@@ -501,7 +501,7 @@
         {
           "tense": "The mess",
           "problem": "Payouts, fees and refunds that never tie out.",
-          "fix": "Fibr matches payouts to orders and the bank."
+          "fix": "FiBr matches payouts to orders and the bank."
         },
         {
           "tense": "The lag",

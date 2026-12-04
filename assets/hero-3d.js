@@ -50,7 +50,7 @@
       /* globe: fibonacci sphere with a few points drifting off the surface */
       var y = 1 - (i / (N - 1)) * 2, rad = Math.sqrt(1 - y * y), th = GA * i, k = Math.random() < .12 ? rnd(1.05, 1.25) : 1;
       globe.push([Math.cos(th) * rad * k, y * k, Math.sin(th) * rad * k]);
-      /* fibre: seven strands twisted into one rope, the Fibr idea */
+      /* fibre: seven strands twisted into one rope, the FiBr idea */
       var strand = i % 7, u = (i / N) * 2 - 1, tw = u * Math.PI * 2.2 + strand * (Math.PI * 2 / 7), sr = .36 + .05 * Math.sin(u * 9 + strand);
       fibre.push([u * 1.55, Math.cos(tw) * sr + rnd(-.03, .03), Math.sin(tw) * sr + rnd(-.03, .03)]);
       /* ring: a gold coin edge with an inner rim */
