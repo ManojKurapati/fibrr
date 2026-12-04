@@ -122,3 +122,19 @@ html[data-theme="light"] .roll li.on .n{color:#1C1915}
 html[data-theme="light"] .wins .ok{color:#fff;background:#1F9D6B}
 html[data-theme="light"] .cnote{color:#6B6359}
 @media(prefers-reduced-motion:reduce){.net .flow,.net .ring,.net .pulse{animation:none!important}}
+
+/* headline figures */
+.cstat{position:absolute;top:28px;right:30px;display:flex;flex-direction:column;align-items:flex-end;font:700 11px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:#8F877C}
+.cstat b{font:500 clamp(40px,4.6vw,64px)/.95 "EB Garamond",Georgia,serif;letter-spacing:-.02em;background-image:linear-gradient(100deg,var(--gold) 0%,var(--orange) 35%,#FFE7B0 50%,var(--gold2) 65%,var(--orange) 100%);background-size:220% auto;-webkit-background-clip:text;background-clip:text;color:transparent}
+.motion .cstat b,.motion .bigstat b{animation:shimmer 5s linear infinite}
+.ccard.flag .cstat b{font-size:clamp(60px,7vw,104px)}
+.cstat.sm{position:static;align-items:flex-start;flex-direction:row;align-items:baseline;gap:8px}
+.cstat.sm b{font-size:34px}
+.bigstat{display:flex;flex-direction:column;align-items:center;gap:4px;margin:0 auto 26px}
+.bigstat b{font:500 clamp(72px,10vw,140px)/.9 "EB Garamond",Georgia,serif;letter-spacing:-.03em;background-image:linear-gradient(100deg,var(--gold) 0%,var(--orange) 35%,#FFE7B0 50%,var(--gold2) 65%,var(--orange) 100%);background-size:220% auto;-webkit-background-clip:text;background-clip:text;color:transparent}
+.bigstat span{font:700 12px var(--mono);letter-spacing:.18em;text-transform:uppercase;color:var(--mute2)}
+@keyframes shimmer{to{background-position:-220% 0}}
+.ccard:has(.cstat:not(.sm)) h3,.ccard:has(.cstat:not(.sm)) .k{padding-right:150px}
+.ccard.flag:has(.cstat) h3,.ccard.flag:has(.cstat) .k{padding-right:230px}
+@media(max-width:820px){.cstat:not(.sm){position:static;align-items:flex-start;flex-direction:row;align-items:baseline;gap:8px}.cstat:not(.sm) b,.ccard.flag .cstat b{font-size:48px}.ccard:has(.cstat) h3,.ccard:has(.cstat) .k{padding-right:0!important}}
+html[data-theme="light"] .cstat b,html[data-theme="light"] .bigstat b{background-image:linear-gradient(100deg,#9A6A08 0%,#B8580A 35%,#D9A21B 50%,#A8740A 65%,#B8580A 100%)}

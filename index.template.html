@@ -681,7 +681,7 @@ footer{border-top:1px solid rgba(232,182,56,.12);padding:40px 0;color:var(--mute
   <span class="kicker scr">{{cs.home.kicker}}</span>
   <h2 class="serif h2 split-h" id="csH">{{cs.home.title}}</h2>
   <p class="lede rv">{{cs.sub}}</p>
-  <ul class="crow">{{#each cs.cases}}<li class="rv" style="transition-delay:calc({{@index}} * 80ms)"><a href="case-studies/{{attr slug}}/"><span class="k">{{kicker}}</span><b>{{name}}</b><i>{{cs.read}} →</i></a></li>{{/each}}</ul>
+  <ul class="crow">{{#each cs.cases}}<li class="rv" style="transition-delay:calc({{@index}} * 80ms)"><a href="case-studies/{{attr slug}}/"><span class="k">{{kicker}}</span>{{#if stat}}<span class="cstat sm"><b>{{stat.value}}</b>{{stat.label}}</span>{{/if}}<b>{{name}}</b><i>{{cs.read}} →</i></a></li>{{/each}}</ul>
   <a class="textlink" href="case-studies/">{{cs.home.link}} →</a>
 </div></section>
 

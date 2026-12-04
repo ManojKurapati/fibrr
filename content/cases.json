@@ -1,11 +1,11 @@
 {
-  "_readme": "Copy for /case-studies/. No client names, figures or quotes appear until a client has approved them in writing. Outcomes describe what FiBr does, not invented results. Rebuild with `node build/cases.mjs`.",
+  "_readme": "Copy for /case-studies/. No client names or quotes appear until a client has approved them in writing. Figures come only from Midas (stat fields); add none that have not been confirmed. Outcomes describe what FiBr does, not invented results. Rebuild with `node build/cases.mjs`.",
   "seoTitle": "Case studies: Midas",
   "seoDescription": "How Midas deployed FiBr for a multi-entity, multi-currency group, an ecommerce brand, an automotive group, a trading enterprise and a shipping and logistics group.",
   "kicker": "Case studies",
   "title": "Deployed where finance is *hardest.*",
   "sub": "Many entities, many currencies, many locations. Here is how FiBr went live for the businesses that have all three.",
-  "note": "Client names and figures are withheld.",
+  "note": "Client names are withheld.",
   "read": "Read the case",
   "cta": "Book a demo",
   "labels": {
@@ -35,7 +35,7 @@
       "name": "Diversified group",
       "kicker": "Multi-entity, multi-currency, multi-location",
       "title": "Every entity, every currency, *one view.*",
-      "summary": "A diversified family group running automotive, trading and logistics businesses across several countries, each entity on its own books and in its own currency.",
+      "summary": "A $4 billion diversified family group running automotive, trading and logistics businesses across several countries, each entity on its own books and in its own currency.",
       "profile": [
         "Many legal entities",
         "Several currencies",
@@ -93,14 +93,18 @@
         "Intercompany matched and eliminated, with exceptions in one queue",
         "Every group figure traced to the entity and entry behind it",
         "A finance team that reviews and decides instead of compiling"
-      ]
+      ],
+      "stat": {
+        "value": "$4B",
+        "label": "annual revenue"
+      }
     },
     {
       "slug": "ecommerce",
       "name": "Ecommerce brand",
       "kicker": "Ecommerce",
       "title": "From checkout to the bank, *without the gap.*",
-      "summary": "A direct-to-consumer brand selling through its own online store, with payments, payouts, fees and refunds landing every day.",
+      "summary": "A $25M ARR direct-to-consumer brand selling through its own online store, with payments, payouts, fees and refunds landing every day.",
       "profile": [
         "Online store on Shopify",
         "Card payments on Stripe",
@@ -156,7 +160,11 @@
         "Margin visible as sales happen, not at month-end",
         "A cash forecast to plan stock purchases on",
         "Plain-English answers to why a number moved"
-      ]
+      ],
+      "stat": {
+        "value": "$25M",
+        "label": "ARR"
+      }
     },
     {
       "slug": "automotive-group",

@@ -38,6 +38,7 @@
 </div></header>
 <section style="padding-top:30px"><div class="wrap">
   <div class="cgrid">{{#each cs.cases}}<a class="ccard rv{{#if flagship}} flag{{/if}}" href="{{attr slug}}/" style="transition-delay:calc({{@index}} * 80ms)">
+    {{#if stat}}<span class="cstat"><b>{{stat.value}}</b>{{stat.label}}</span>{{/if}}
     <span class="k">{{kicker}}</span>
     <h3>{{title}}</h3>
     <p>{{summary}}</p>
@@ -53,6 +54,7 @@
   <span class="kicker">{{c.kicker}}</span>
   <h1 class="serif split-h">{{c.title}}</h1>
   <p class="sub">{{c.summary}}</p>
+  {{#if c.stat}}<div class="bigstat rv"><b>{{c.stat.value}}</b><span>{{c.stat.label}}</span></div>{{/if}}
   <ul class="chips-row">{{#each c.profile}}<li>{{this}}</li>{{/each}}</ul>
   <div class="net" id="net" data-nodes="{{json c.nodes}}" data-core="{{attr c.core}}">
     <div class="net-list" aria-hidden="true"><div class="net-core">{{c.core}}</div><ul>{{#each c.nodes}}<li>{{this}}</li>{{/each}}</ul></div>
