@@ -28,6 +28,7 @@
 </script>
 <!-- motion is on unless ?static, reduced motion or no IntersectionObserver; the intro curtain and hidden hero only apply then -->
 <script>(function(d){try{if(!/[?&]static/.test(location.search)&&!matchMedia('(prefers-reduced-motion: reduce)').matches&&'IntersectionObserver' in window)d.classList.add('motion','hang-pending')}catch(e){}})(document.documentElement)</script>
+<script>(function(d){try{if(localStorage.getItem('midas-theme')==='light')d.dataset.theme='light'}catch(e){}})(document.documentElement)</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/midas.css">
@@ -512,6 +513,7 @@ footer{border-top:1px solid rgba(232,182,56,.12);padding:40px 0;color:var(--mute
 /* ---------- motion off: final states ---------- */
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}}
 </style>
+<link rel="stylesheet" href="assets/light.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -542,6 +544,7 @@ footer{border-top:1px solid rgba(232,182,56,.12);padding:40px 0;color:var(--mute
       <a class="sol-all" href="solutions/">See all solutions →</a>
     </div>
   </div>
+  <button class="theme-tg" type="button" aria-pressed="false" aria-label="Switch to light mode" data-tolight="Switch to light mode" data-todark="Switch to dark mode"><svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2.2M12 19.8V22M4.9 4.9l1.6 1.6M17.5 17.5l1.6 1.6M2 12h2.2M19.8 12H22M4.9 19.1l1.6-1.6M17.5 6.5l1.6-1.6"/></svg></button>
   <a class="btn btn-cta mag" href="#demo" data-track="cta_book_demo" data-loc="nav"><span>Book a demo</span></a>
 </div></nav>
 
@@ -794,6 +797,7 @@ footer{border-top:1px solid rgba(232,182,56,.12);padding:40px 0;color:var(--mute
 
 <script src="assets/midas.js"></script>
 <script src="assets/menu.js"></script>
+<script src="assets/theme.js"></script>
 <script src="assets/hero-3d.js"></script>
 <script>
 (function(){

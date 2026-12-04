@@ -13,14 +13,19 @@
   var HOLD = [2600, 5200, 5200, 5200];          /* ms per shape: cloud, globe, fibre, ring */
   var ORDER = [0, 1, 2, 3];
   var mx = 0, my = 0, tmx = 0, tmy = 0, rotY = 0, zoom = 0;
-  var sprites = [];
+  var sprites = [], spritesLight = [], root = document.documentElement;
+  function isLight() { return root.dataset.theme === 'light'; }
 
   function rnd(a, b) { return a + Math.random() * (b - a); }
 
   /* soft glowing dots, pre-rendered once per colour */
   function makeSprites() {
-    var cols = ['255,231,176', '247,200,115', '232,182,56', '217,162,27', '224,122,16'];
-    sprites = cols.map(function (c) {
+    sprites = paint(['255,231,176', '247,200,115', '232,182,56', '217,162,27', '224,122,16']);
+    /* on a light page the points are drawn normally, in deeper golds, so they read against ivory */
+    spritesLight = paint(['176,122,11', '192,138,18', '154,106,8', '184,88,10', '217,162,27']);
+  }
+  function paint(cols) {
+    return cols.map(function (c) {
       var s = document.createElement('canvas'), n = 32; s.width = s.height = n;
       var g = s.getContext('2d'), gr = g.createRadialGradient(n / 2, n / 2, 0, n / 2, n / 2, n / 2);
       gr.addColorStop(0, 'rgba(' + c + ',1)'); gr.addColorStop(.25, 'rgba(' + c + ',.85)'); gr.addColorStop(1, 'rgba(' + c + ',0)');
@@ -62,7 +67,8 @@
 
   function draw(T, target, settle) {
     ctx.clearRect(0, 0, W, H);
-    ctx.globalCompositeOperation = 'lighter';
+    var light = isLight(), set = light ? spritesLight : sprites;
+    ctx.globalCompositeOperation = light ? 'source-over' : 'lighter';
     var S = Math.min(W, H) * (W < 700 ? .36 : .34) * (1 + zoom * 1.6), cx = W / 2, cy = H / 2, F = 3.2;
     var ry = rotY + mx * .5, rx = .28 + my * .35 + (shape === 3 ? -.25 : 0);
     var cyR = Math.cos(ry), syR = Math.sin(ry), cxR = Math.cos(rx), sxR = Math.sin(rx);
@@ -83,8 +89,8 @@
       if (px < -20 || px > W + 20 || py < -20 || py > H + 20) continue;
       var depth = (1.6 - z2) / 3.2;                   /* 1 near, 0 far */
       var size = (2 + p.s * 3.2) * f * (W < 700 ? .8 : 1);
-      ctx.globalAlpha = Math.max(.04, Math.min(1, (.18 + depth * .75) * (.75 + .25 * Math.sin(T * 2 + p.ph)) * (1 - zoom * .7)));
-      ctx.drawImage(sprites[p.sp], px - size / 2, py - size / 2, size, size);
+      ctx.globalAlpha = Math.max(.04, Math.min(1, (.18 + depth * .75) * (.75 + .25 * Math.sin(T * 2 + p.ph)) * (1 - zoom * .7))) * (light ? .7 : 1);
+      ctx.drawImage(set[p.sp], px - size / 2, py - size / 2, size, size);
     }
     ctx.globalAlpha = 1;
     ctx.globalCompositeOperation = 'source-over';
@@ -113,6 +119,7 @@
   function stop() { running = false; }
 
   makeSprites(); build();
+  document.addEventListener('themechange', function () { if (reduce) drawStatic(); });
   addEventListener('pointermove', function (e) { tmx = e.clientX / innerWidth - .5; tmy = e.clientY / innerHeight - .5; }, { passive: true });
   var rt; addEventListener('resize', function () { clearTimeout(rt); rt = setTimeout(function () { build(); if (reduce) drawStatic(); }, 150); });
   if ('IntersectionObserver' in window) new IntersectionObserver(function (es) { visible = es[0].isIntersecting; visible ? start() : stop(); }).observe(cv);
