@@ -1,7 +1,5 @@
 /* Integrations: spread the orbit, filter by group, search by name. */
 (function () {
-  var orbs = document.querySelectorAll('.orb');
-  orbs.forEach(function (o, i) { o.style.setProperty('--a', (360 / orbs.length * i).toFixed(2) + 'deg'); o.style.setProperty('--i', i); });
 
   var chips = document.querySelectorAll('.ichip'), cards = document.querySelectorAll('.icard'), q = document.getElementById('iq'), empty = document.querySelector('.iempty');
   var group = 'all';

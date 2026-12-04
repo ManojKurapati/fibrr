@@ -35,6 +35,7 @@
 <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/midas.css">
 <link rel="stylesheet" href="assets/menu.css">
+<link rel="stylesheet" href="assets/orbit.css">
 <link rel="stylesheet" href="assets/team.css">
 <link rel="stylesheet" href="assets/cases.css">
 <style>
@@ -155,7 +156,8 @@ nav.top .links a:hover,nav.top .links a.cur{color:var(--gold2)}
 @media(max-width:600px){.hang-label{font-size:11px;padding:5px 8px}.hang-row{row-gap:1.05em}.hero-h{min-height:2.9em}.hero{padding:80px 0 110px}}
 
 /* ---------- systems marquee ---------- */
-.connects{padding:40px 0 30px;text-align:center;overflow:hidden}
+.connects{padding:40px 0 40px;text-align:center;overflow:hidden}
+.connects .orbit{margin-top:0}
 .connects p{font:600 12.5px var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--mute2);margin:0 0 22px;padding:0 24px}
 .cmq{display:flex;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent);mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent)}
 .cmq+.cmq{margin-top:12px}
@@ -570,12 +572,12 @@ footer{border-top:1px solid rgba(232,182,56,.12);padding:40px 0;color:var(--mute
 <div class="cue" aria-hidden="true"><i></i>Scroll</div>
 </header>
 
-<section class="connects" aria-label="Works with the systems you already use">
-  <p>Works with the systems you already use</p>
-  <div class="cmq"><ul><li>NetSuite</li><li>QuickBooks</li><li>Xero</li><li>Zoho Books</li><li>Tally</li><li>Excel</li><li>Bank feeds</li><li>Stripe</li><li>Shopify</li><li>Email</li><li>WhatsApp</li></ul><ul aria-hidden="true"><li>NetSuite</li><li>QuickBooks</li><li>Xero</li><li>Zoho Books</li><li>Tally</li><li>Excel</li><li>Bank feeds</li><li>Stripe</li><li>Shopify</li><li>Email</li><li>WhatsApp</li></ul></div>
-  <div class="cmq rev" aria-hidden="true"><ul><li>NetSuite</li><li>QuickBooks</li><li>Xero</li><li>Zoho Books</li><li>Tally</li><li>Excel</li><li>Bank feeds</li><li>Stripe</li><li>Shopify</li><li>Email</li><li>WhatsApp</li></ul><ul><li>NetSuite</li><li>QuickBooks</li><li>Xero</li><li>Zoho Books</li><li>Tally</li><li>Excel</li><li>Bank feeds</li><li>Stripe</li><li>Shopify</li><li>Email</li><li>WhatsApp</li></ul></div>
-  <a class="textlink" href="integrations/" style="margin-top:24px">See all integrations →</a>
-</section>
+<section class="connects" aria-labelledby="cnxH"><div class="wrap">
+  <p id="cnxH">Works with the systems you already use</p>
+  <ul class="vh"><li>NetSuite</li><li>Business Central</li><li>QuickBooks Online</li><li>Xero</li><li>Zoho Books</li><li>Tally</li><li>Excel</li><li>Finance inbox</li><li>WhatsApp</li><li>Bank feeds</li><li>Stripe</li><li>Shopify</li></ul>
+  <div class="orbit" aria-hidden="true"><div class="beams"></div><div class="orbit-in"><span class="orb"><i class="lg"><img src="assets/logos/oracle.svg" alt="" width="18" height="18"></i>NetSuite</span><span class="orb"><i>Bc</i>Business Central</span><span class="orb"><i class="lg"><img src="assets/logos/quickbooks.svg" alt="" width="18" height="18"></i>QuickBooks Online</span><span class="orb"><i class="lg"><img src="assets/logos/xero.svg" alt="" width="18" height="18"></i>Xero</span><span class="orb"><i class="lg"><img src="assets/logos/zoho-books.svg" alt="" width="18" height="18"></i>Zoho Books</span><span class="orb"><i>Ta</i>Tally</span><span class="orb"><i>Xl</i>Excel</span><span class="orb"><i class="lg"><img src="assets/logos/inbox.svg" alt="" width="18" height="18"></i>Finance inbox</span><span class="orb"><i class="lg"><img src="assets/logos/whatsapp.svg" alt="" width="18" height="18"></i>WhatsApp</span><span class="orb"><i class="lg"><img src="assets/logos/bank.svg" alt="" width="18" height="18"></i>Bank feeds</span><span class="orb"><i class="lg"><img src="assets/logos/stripe.svg" alt="" width="18" height="18"></i>Stripe</span><span class="orb"><i class="lg"><img src="assets/logos/shopify.svg" alt="" width="18" height="18"></i>Shopify</span></div><div class="core">FiBr</div></div>
+  <a class="textlink" href="integrations/">See all integrations →</a>
+</div></section>
 
 
 
@@ -820,6 +822,7 @@ footer{border-top:1px solid rgba(232,182,56,.12);padding:40px 0;color:var(--mute
 <script src="assets/midas.js"></script>
 <script src="assets/menu.js"></script>
 <script src="assets/theme.js"></script>
+<script src="assets/orbit.js"></script>
 <script src="assets/hero-3d.js"></script>
 <script>
 (function(){
