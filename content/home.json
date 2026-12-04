@@ -24,6 +24,10 @@
         "href": "teammates/"
       },
       {
+        "label": "Integrations",
+        "href": "integrations/"
+      },
+      {
         "label": "How it works",
         "href": "#how"
       },
@@ -75,7 +79,8 @@
       "Shopify",
       "Email",
       "WhatsApp"
-    ]
+    ],
+    "link": "See all integrations"
   },
   "logos": {
     "_todo": "TODO: add real customer logos here, e.g. { \"name\": \"Company\", \"src\": \"/assets/logos/company.svg\" }. The row stays hidden while this list is empty. Never add a logo without the customer's written permission.",
@@ -357,6 +362,10 @@
   "footer": {
     "tagline": "Finance infrastructure for the business revolution.",
     "links": [
+      {
+        "label": "Integrations",
+        "href": "integrations/"
+      },
       {
         "label": "Security",
         "href": "security/"
