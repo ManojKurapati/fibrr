@@ -2,11 +2,11 @@
   "_readme": "All homepage copy lives in this file. Edit the text, then rebuild (Netlify rebuilds on every push; on Windows run build/build.ps1). Wrap words in *asterisks* to make them gold italic. Keys starting with _ are notes and never appear on the page.",
   "seo": {
     "title": "Midas: Reinventing finance",
-    "description": "Midas is building financial infrastructure for the agentic world. FiBr, the financial brain, gathers, evolves and forecasts your data.",
+    "description": "Midas is building financial infrastructure for the agentic world. FiBr, your financial brain, gathers, evolves and forecasts your data.",
     "ogTitle": "Midas: Reinventing finance",
-    "ogDescription": "Midas is building financial infrastructure for the agentic world. FiBr, the financial brain, gathers, evolves and forecasts your data.",
+    "ogDescription": "Midas is building financial infrastructure for the agentic world. FiBr, your financial brain, gathers, evolves and forecasts your data.",
     "ogImageAlt": "Reinvent finance. Truth is power. Have both. Midas.",
-    "orgDescription": "Midas is building financial infrastructure for the agentic world, making enterprise resources finance native. FiBr, the financial brain, gathers, evolves and forecasts your data."
+    "orgDescription": "Midas is building financial infrastructure for the agentic world, making enterprise resources finance native. FiBr, your financial brain, gathers, evolves and forecasts your data."
   },
   "nav": {
     "logoAlt": "Midas",
@@ -61,7 +61,7 @@
       }
     ],
     "resolve": "Reinventing finance.",
-    "sub": "Midas is building financial infrastructure for the agentic world, making enterprise resources finance native. FiBr, the financial brain, gathers, evolves and forecasts your data.",
+    "sub": "Midas is building financial infrastructure for the agentic world, making enterprise resources finance native. FiBr, your financial brain, gathers, evolves and forecasts your data.",
     "cta": "Book a demo",
     "replay": "Replay",
     "scroll": "Scroll",
@@ -207,7 +207,7 @@
   },
   "fibr": {
     "eyebrow": "Meet FiBr",
-    "title": "FiBr, the *Financial Brain.*",
+    "title": "FiBr, your *Financial Brain.*",
     "intro": "It cleans your data, captures it live and forecasts from it.",
     "tiles": [
       {
@@ -301,7 +301,7 @@
       },
       {
         "kind": "brain",
-        "label": "FiBr, the financial brain",
+        "label": "FiBr, your financial brain",
         "chips": [
           "Every number traced to source",
           "Human approves every posting",
@@ -318,7 +318,7 @@
         ]
       }
     ],
-    "flow": "FiBr, the financial brain"
+    "flow": "FiBr, your financial brain"
   },
   "truth": {
     "line1": "Truth is power.",
