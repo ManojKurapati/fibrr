@@ -16,8 +16,8 @@
     {
       "id": "reconciler",
       "initial": "I",
-      "tense": "The past",
-      "name": "The Reconciler",
+      "tense": "Past",
+      "name": "Reconciler",
       "line": "Turns everything that already happened into one clean ledger.",
       "does": [
         "Matches bank, ledger and card lines",
@@ -28,8 +28,8 @@
     {
       "id": "recorder",
       "initial": "II",
-      "tense": "The present",
-      "name": "The Recorder",
+      "tense": "Present",
+      "name": "Recorder",
       "line": "Captures every transaction the moment it happens.",
       "does": [
         "Reads invoices from email and WhatsApp",
@@ -40,8 +40,8 @@
     {
       "id": "forecaster",
       "initial": "III",
-      "tense": "The future",
-      "name": "The Forecaster",
+      "tense": "Future",
+      "name": "Forecaster",
       "line": "Models cash and P&L on numbers you can trust.",
       "does": [
         "Keeps a rolling cash and P&L forecast",
@@ -53,7 +53,7 @@
       "id": "analyst",
       "initial": "IV",
       "tense": "Any time",
-      "name": "The Analyst",
+      "name": "Analyst",
       "line": "Answers in plain English, traced to source.",
       "does": [
         "Answers questions about any number",
@@ -65,7 +65,7 @@
       "id": "auditor",
       "initial": "V",
       "tense": "Always",
-      "name": "The Auditor",
+      "name": "Auditor",
       "line": "Keeps the record straight, so you never have to reconstruct it.",
       "does": [
         "Logs every action every Teammate takes",
