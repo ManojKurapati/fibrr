@@ -13,6 +13,7 @@ All wording lives in `content/*.json`. Wrap words in `*asterisks*` to make them 
 | Teammates (`/teammates/`) | `content/teammates.json` | `teammates.template.html` | `build/teammates.mjs` |
 | Integrations (`/integrations/`) | `content/integrations.json` | `integrations.template.html` | `build/integrations.mjs` |
 | Case studies (`/case-studies/`) | `content/cases.json` | `cases.template.html` | `build/cases.mjs` |
+| Product (`/product/`) | `content/product.json` | `product.template.html` | `build/product.mjs` |
 | Platform (`/platform/`) | `content/platform.json` | `platform.template.html` | `build/platform.mjs` |
 | Security (`/security/`) | `content/security.json` | `security.template.html` | `build/security.mjs` |
 
@@ -21,7 +22,7 @@ The top nav and Solutions menu are shared: `build/partials/nav.html`.
 ## Rebuilding
 
 ```
-node build/render.mjs && node build/solutions.mjs && node build/teammates.mjs && node build/integrations.mjs && node build/cases.mjs && node build/security.mjs && node build/platform.mjs
+node build/render.mjs && node build/solutions.mjs && node build/teammates.mjs && node build/integrations.mjs && node build/cases.mjs && node build/security.mjs && node build/platform.mjs && node build/product.mjs
 ```
 
 Then commit the generated HTML. A missing or misspelt key stops the build and names it.

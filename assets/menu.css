@@ -18,7 +18,7 @@
 @keyframes solIn{from{opacity:0;transform:translateY(8px)}}
 .sol-all{display:inline-flex;gap:8px;margin:16px 0 0 10px;padding-top:14px;color:#E8B638;font-weight:600;font-size:14.5px}
 .sol-all:hover{color:#fff}
-@media(max-width:900px){.nav .links{order:3;width:auto;flex:1 1 calc(100% - 120px);min-width:0}.sol{order:4}.sol-btn{margin-left:14px;font-size:14px;padding:6px 0 10px}.sol-in{grid-template-columns:1fr;gap:18px}.sol-menu{padding:20px 14px 16px;max-height:calc(100vh - 140px)}}
+@media(max-width:900px){.nav .links{order:3;width:auto;flex:1 1 0;min-width:0}.sol{order:4}.sol-btn{margin-left:14px;font-size:14px;padding:6px 0 10px}.sol-in{grid-template-columns:1fr;gap:18px}.sol-menu{padding:20px 14px 16px;max-height:calc(100vh - 140px)}}
 @media(max-width:420px){.sol-ind ul{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){.sol-menu,.sol.open .sol-menu li,.sol-btn svg{transition:none;animation:none}}
 
@@ -29,3 +29,13 @@ html[data-theme="light"] .sol-foot{border-color:rgba(150,105,30,.16)}
 @media(max-width:1060px){.sol-in{grid-template-columns:1fr 2fr}.sol-cases{grid-column:1/-1;border-left:0;padding-left:0}}
 @media(max-width:900px){.sol-cases{border-top:1px solid rgba(232,182,56,.16);padding-top:16px}}
 html[data-theme="light"] .sol-cases{border-color:rgba(150,105,30,.18)}
+
+/* Product menu: two groups, each item with a one-line description */
+.prod-menu{width:min(720px,calc(100vw - 24px))}
+.prod-in{grid-template-columns:1fr 1fr!important}
+.prod-menu a{display:flex;flex-direction:column;gap:2px}
+.prod-menu a b{font-weight:600}
+.prod-menu a small{font-size:13px;color:#9A8F80;font-weight:400}
+.nav .sol+.sol .sol-btn{margin-left:22px}
+html[data-theme="light"] .prod-menu a small{color:#6B6359}
+@media(max-width:900px){.prod-in{grid-template-columns:1fr!important}.nav .sol+.sol .sol-btn{margin-left:14px}}

@@ -2,6 +2,7 @@
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { render } from './render.mjs';
+import { prodNav } from './shared.mjs';
 
 const root = fileURLToPath(new URL('..', import.meta.url));
 const read = f => readFileSync(root + f, 'utf8');
@@ -11,7 +12,7 @@ const team = JSON.parse(read('content/teammates.json'));
 const sol = JSON.parse(read('content/solutions.json'));
 const tpl = read('cases.template.html').replace('<!--NAV-->', read('build/partials/nav.html'));
 const mate = id => { const m = team.mates.find(x => x.id === id); if (!m) throw new Error('Unknown Teammate: ' + id); return m; };
-const base = { nav: home.nav, footer: home.footer, sol, cs };
+const base = { nav: home.nav, footer: home.footer, prod: prodNav(), sol, cs };
 
 mkdirSync(root + 'case-studies', { recursive: true });
 writeFileSync(root + 'case-studies/index.html', render(tpl, { ...base, base: '../', isIndex: true, c: false }));

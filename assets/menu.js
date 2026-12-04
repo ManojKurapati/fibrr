@@ -1,6 +1,6 @@
-/* Solutions menu: click or tap to open, hover opens it with a mouse, Escape or a click outside closes it. */
+/* Nav dropdowns (Product, Solutions): click or tap to open, hover opens it with a mouse, Escape or a click outside closes it. */
 (function () {
-  var sol = document.getElementById('sol'); if (!sol) return;
+  document.querySelectorAll('nav .sol').forEach(function (sol) {
   var btn = sol.querySelector('.sol-btn'), menu = sol.querySelector('.sol-menu'), t = 0;
   sol.querySelectorAll('.sol-menu li').forEach(function (li, i) { li.style.setProperty('--i', i); });
   function set(open) { sol.classList.toggle('open', open); btn.setAttribute('aria-expanded', open ? 'true' : 'false'); }
@@ -16,4 +16,5 @@
       n.addEventListener('mouseleave', function () { clearTimeout(t); t = setTimeout(function () { set(false); }, 220); });
     });
   }
+  });
 })();

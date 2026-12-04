@@ -3,6 +3,7 @@
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { render } from './render.mjs';
+import { prodNav } from './shared.mjs';
 
 const root = fileURLToPath(new URL('..', import.meta.url));
 const read = f => readFileSync(root + f, 'utf8');
@@ -13,7 +14,7 @@ const tpl = read('solutions.template.html').replace('<!--NAV-->', read('build/pa
 
 /* the menu marks the page you are on */
 const withCurrent = slug => ({ ...sol, roles: sol.roles.map(r => ({ ...r, current: r.slug === slug })), industries: sol.industries.map(r => ({ ...r, current: r.slug === slug })) });
-const base = { nav: home.nav, footer: home.footer, cs };
+const base = { nav: home.nav, footer: home.footer, prod: prodNav(), cs };
 
 mkdirSync(root + 'solutions', { recursive: true });
 writeFileSync(root + 'solutions/index.html', render(tpl, { ...base, base: '../', sol: withCurrent(null), isIndex: true, p: false }));
