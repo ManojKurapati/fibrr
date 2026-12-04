@@ -1,5 +1,5 @@
 /* Midas homepage renderer: fills index.template.html with copy from content/home.json and writes index.html.
-   No dependencies. Runs in Node (Netlify build: `node build/render.mjs`) and in a browser (build/build.ps1 uses headless Chrome).
+   No dependencies. Runs in Node (Netlify build: `node build/render.mjs`).
 
    Template syntax
      {{path.to.value}}         text, HTML-escaped; *words* become <span class="gold">words</span>
