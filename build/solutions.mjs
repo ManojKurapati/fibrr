@@ -7,12 +7,13 @@ import { render } from './render.mjs';
 const root = fileURLToPath(new URL('..', import.meta.url));
 const read = f => readFileSync(root + f, 'utf8');
 const home = JSON.parse(read('content/home.json'));
+const cs = JSON.parse(read('content/cases.json'));
 const sol = JSON.parse(read('content/solutions.json'));
 const tpl = read('solutions.template.html').replace('<!--NAV-->', read('build/partials/nav.html'));
 
 /* the menu marks the page you are on */
 const withCurrent = slug => ({ ...sol, roles: sol.roles.map(r => ({ ...r, current: r.slug === slug })), industries: sol.industries.map(r => ({ ...r, current: r.slug === slug })) });
-const base = { nav: home.nav, footer: home.footer };
+const base = { nav: home.nav, footer: home.footer, cs };
 
 mkdirSync(root + 'solutions', { recursive: true });
 writeFileSync(root + 'solutions/index.html', render(tpl, { ...base, base: '../', sol: withCurrent(null), isIndex: true, p: false }));
