@@ -1,4 +1,4 @@
 [build]
   publish = "."
   # Rebuild every page from its template and content/*.json (no dependencies).
-  command = "node build/render.mjs && node build/solutions.mjs && node build/teammates.mjs && node build/integrations.mjs && node build/cases.mjs && node build/security.mjs"
+  command = "node build/render.mjs && node build/solutions.mjs && node build/teammates.mjs && node build/integrations.mjs && node build/cases.mjs && node build/security.mjs && node build/platform.mjs"
