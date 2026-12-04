@@ -380,11 +380,11 @@
       },
       {
         "label": "Privacy",
-        "href": "tech/privacy/"
+        "url": "https://midascfo.com/tech/privacy/"
       },
       {
         "label": "Terms",
-        "href": "tech/terms/"
+        "url": "https://midascfo.com/tech/terms/"
       }
     ],
     "copyright": "© 2026 Midas"

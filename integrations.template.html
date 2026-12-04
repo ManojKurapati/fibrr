@@ -31,7 +31,7 @@
   <h1 class="serif split-h">{{ig.title}}</h1>
   <p class="sub">{{ig.sub}}</p>
   <a class="btn btn-cta mag" href="{{base}}#demo" data-track="cta_book_demo" data-loc="integrations-hero"><span>{{ig.cta}}</span></a>
-  <div class="orbit" aria-hidden="true"><div class="beams"></div><div class="orbit-in">{{#each ig.items}}<span class="orb"><i>{{mono}}</i>{{name}}</span>{{/each}}</div><div class="core">{{ig.core}}</div></div>
+  <div class="orbit" aria-hidden="true"><div class="beams"></div><div class="orbit-in">{{#each ig.items}}<span class="orb">{{#if logo}}<i class="lg"><img src="{{base}}{{attr logo}}" alt="" width="18" height="18"></i>{{/if}}{{#if nologo}}<i>{{mono}}</i>{{/if}}{{name}}</span>{{/each}}</div><div class="core">{{ig.core}}</div></div>
 </div></header>
 
 <section class="center" id="all" aria-labelledby="allH" style="padding-top:70px"><div class="wrap">
@@ -42,13 +42,14 @@
     <label class="isearch"><span class="vh">{{ig.searchLabel}}</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><input id="iq" type="search" placeholder="{{attr ig.searchPlaceholder}}" autocomplete="off"></label>
   </div>
   <div class="igrid" aria-live="polite">{{#each ig.items}}<article class="icard rv" data-group="{{attr group}}" data-group-label="{{attr groupLabel}}" data-name="{{attr name}}" style="transition-delay:calc({{@index}} * 40ms)">
-    <span class="imono" aria-hidden="true">{{mono}}</span>
+    {{#if logo}}<span class="ilogo" aria-hidden="true"><img src="{{base}}{{attr logo}}" alt="" width="30" height="30" loading="lazy"></span>{{/if}}{{#if nologo}}<span class="imono" aria-hidden="true">{{mono}}</span>{{/if}}
     <small>{{groupLabel}}</small>
     <b>{{name}}</b>
     <span>{{text}}</span>
     <em class="ro">Read-only</em>
   </article>{{/each}}</div>
   <p class="iempty">{{ig.emptyText}}</p>
+  <p class="tm-note">{{ig.trademarks}}</p>
 </div></section>
 
 <section class="center" aria-labelledby="stepsH"><div class="wrap">
@@ -64,7 +65,7 @@
 </main>
 <footer><div class="wrap foot">
   <div><img src="{{base}}cfo-preview/img/logo.svg" alt="{{attr nav.logoAlt}}" width="104" height="26" style="height:26px;width:auto"><p style="margin:10px 0 0">{{footer.tagline}}</p></div>
-  <div>{{#each footer.links}}<a href="{{base}}{{attr href}}">{{label}}</a>{{/each}}</div>
+  <div>{{#each footer.links}}<a href="{{#if url}}{{attr url}}{{/if}}{{#if href}}{{base}}{{attr href}}{{/if}}">{{label}}</a>{{/each}}</div>
   <div>{{footer.copyright}}</div>
 </div></footer>
 

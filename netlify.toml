@@ -1,7 +1,7 @@
 [build]
   publish = "."
   # Rebuild the homepage and the solutions pages from their templates and content/*.json (no dependencies).
-  command = "node build/render.mjs && node build/solutions.mjs && node build/teammates.mjs && node build/integrations.mjs && node build/cases.mjs"
+  command = "node build/render.mjs && node build/solutions.mjs && node build/teammates.mjs && node build/integrations.mjs && node build/cases.mjs && node build/security.mjs"
 
 # Internal working docs are in the repo but must not be served.
 [[redirects]]

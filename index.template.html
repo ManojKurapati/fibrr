@@ -716,7 +716,7 @@ footer{border-top:1px solid rgba(232,182,56,.12);padding:40px 0;color:var(--mute
 
 <footer><div class="wrap foot">
   <div><img src="cfo-preview/img/logo.svg" alt="{{attr nav.logoAlt}}" width="104" height="26" style="height:26px;width:auto"><p style="margin:10px 0 0">{{footer.tagline}}</p></div>
-  <div>{{#each footer.links}}<a href="{{attr href}}">{{label}}</a>{{/each}}</div>
+  <div>{{#each footer.links}}<a href="{{#if url}}{{attr url}}{{/if}}{{#if href}}{{attr href}}{{/if}}">{{label}}</a>{{/each}}</div>
   <div>{{footer.copyright}}</div>
 </div></footer>
 
