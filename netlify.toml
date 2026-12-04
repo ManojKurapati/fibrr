@@ -1,30 +1,4 @@
 [build]
   publish = "."
-  # Rebuild the homepage and the solutions pages from their templates and content/*.json (no dependencies).
+  # Rebuild every page from its template and content/*.json (no dependencies).
   command = "node build/render.mjs && node build/solutions.mjs && node build/teammates.mjs && node build/integrations.mjs && node build/cases.mjs && node build/security.mjs"
-
-# Internal working docs are in the repo but must not be served.
-[[redirects]]
-  from = "/docs/*"
-  to = "/"
-  status = 302
-  force = true
-
-# Private pitch pages and the placeholder-only benchmark stay out of search engines.
-[[headers]]
-  for = "/for/*"
-  [headers.values]
-    X-Robots-Tag = "noindex, nofollow"
-
-[[headers]]
-  for = "/benchmark/*"
-  [headers.values]
-    X-Robots-Tag = "noindex"
-
-# Hatch HQ (private family-office board, data AES-GCM encrypted): never indexed, never cached
-[[headers]]
-  for = "/hatchhq/*"
-  [headers.values]
-    X-Robots-Tag = "noindex, nofollow, noarchive"
-    Cache-Control = "no-cache"
-    Referrer-Policy = "no-referrer"

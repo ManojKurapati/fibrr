@@ -1,3 +1,0 @@
-User-agent: *
-Allow: /
-Sitemap: https://midascfo.com/mining/sitemap.xml
